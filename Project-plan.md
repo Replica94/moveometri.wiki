@@ -1,1 +1,93 @@
+# Cover page
 # Contents
+# Introduction
+
+What is the app
+What does it do
+Where can it be used
+Who would use
+
+# Objectives
+
+Where it can be used
+What does it solve
+
+# Use cases
+# Usage workflow
+
+## Using app
+Install app -> Start it -> Main screen.
+
+## Add new trip timer
+Main screen -> Start trip -> Choose category -> Start & view progress -> Stop & show results -> Return to main screen.
+## Add new trip category
+Main screen -> Start trip -> Choose category "Custom" and type name -> Start timer.
+
+## View trip times
+Main screen -> View history -> View all history -> Return to main screen.
+
+## View trip times from category
+Main screen -> View history -> View all history -> Select category to view -> Return to main screen.
+
+## Creating user for app
+Main screen -> Select Login from menu -> Register user -> User registered and then return to main screen.
+Note, don't make it login automatically as user might not remember the username and password instantly.
+
+## Login to app to syncronize history with server
+Main screen -> Select Login from menu -> Login with user -> User logged in, return to main screen -> All history is automatically syncronized with server.
+
+# Mockups
+
+[Ninja mock mockup](https://ninjamock.com/s/T6WGFWx)
+
+# OOP
+# UML
+# Database planning
+# Backend
+# Workload
+## Required objects
+
+### Interface.
+
+* Page 1 - Main screen.
+    * Menu - Burger menu.
+        * Login -> Login & Register page.
+        * Settings -> Settings page.
+    * Start trip - Button -> Make trip page.
+    * Go to history - Button -> History page.
+* Page 2 - Login & Register.
+    * Username - Input field.
+    * Password - Input field.
+    * Repeat password - Input field.
+    * Login - Button -> Login and return main screen.
+    * Register - Button -> Register user and return main screen.
+* Page 3 - Make trip.
+    * Category - Dropdown list <- Fetch data from local file or server.
+    * Add category name - Input field.
+    * Add category - Button.
+    * Start - Button -> Show progress page.
+* Page 4 - Show progress.
+    * Show time - Text.
+    * Show travel distance - Text.
+    * Show travel route - Map & line.
+    * Stop / return - Button
+        -> Stops timer and button renames return.
+        -> Return to main screen.
+* Page 5 - History.
+    * Show history graph - Graph.
+    * Select category - Dropdown list <- Fetch data from local file or server.
+    * Trips - List.
+        * Trip - List item.
+            * Date - Text.
+            * Category - Text.
+            * Travel distance - Text.
+            * Time - Text.
+    * Return - Button -> Return to main screen.
+
+### Database
+
+* User
+    * Username - Text
+    * Password - Text
+
+## Time plan

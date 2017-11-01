@@ -5,7 +5,7 @@
 * [Objectives](#Objectives)
 * [Use cases](#Use-cases)
 * [Usage workflow](#Usage-workflow)
-* [Mockups](Mockups)
+* [Mockups](#Mockups)
 * [Object oriented programming](#OOP)
 * [UML](#UML)
 * [Database plan](#Database-planning)

@@ -60,7 +60,7 @@ Main screen -> Select Login from menu -> Login with user -> User logged in, retu
 # Workload
 ## Required objects
 
-### Interface.
+### Android Interface.
 
 * Page 1 - Main screen.
     * Menu - Burger menu.
@@ -97,10 +97,39 @@ Main screen -> Select Login from menu -> Login with user -> User logged in, retu
             * Time - Text.
     * Return - Button -> Return to main screen.
 
+### Android Scripts
+
+* Server handler.
+    * Get data.
+    * Input data.
+    * Login user.
+    * Logout user.
+    * Register user.
+    * Add new trip.
+    * Add new category.
+    * Get history.
+
+* Trip handler.
+    * Start trip.
+        * Collect location and path information.
+        * Show the information
+            * Time and distance traveled.
+            * Route traveled.
+    * Stop trip.
+        * Save the information.
+
 ### Database
 
-* User
-    * Username - Text
-    * Password - Text
+* User.
+    * UserId - primary key.
+    * Username - string.
+    * Password - string.
+    * Trips - key.
+* Trip.
+    * TripId - primary key.
+    * Category - string.
+    * Date - date.
+    * Time - time.
+    * Distance - number.
 
 ## Time plan

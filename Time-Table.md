@@ -6,7 +6,6 @@ Here comes time used in project.
 * [Antti](#antti)
 * [Santeri](#santeri)
 * [Juha-Matti](#juha-matti)
-* [Total time spent](#total-time-spent)
 
 # Time used in project
 
@@ -15,26 +14,27 @@ Here comes time used in project.
 | Date | What did you do | Time spent (h) |
 |:---:|:---:|:---:|
 | 1.11.2017| Meeting | Quality time to figure out what to do. |
+|| Total time | 0h |
 
 ## Antti
 
 | Date | What did you do | Time spent (h) |
 |:---:|:---:|:---:|
 | 1.11.2017| Meeting | Quality time to figure out what to do. |
-|| Total time spent | 0h |
+|| Total time | 0h |
 
 ## Santeri
 
 | Date | What did you do | Time spent (h) |
 |:---:|:---:|:---:|
 | 1.11.2017| Meeting | Quality time to figure out what to do. |
-|| Total time spent | 0h |
+|| Total time | 0h |
 
 ## Juha-Matti
 
 | Date | What did you do | Time spent (h) |
 |:---:|:---:|:---:|
 | 1.11.2017| Meeting | Quality time to figure out what to do. |
-|| Total time spent | 0h |
+|| Total time | 0h |
 
-# Total time spent
+

@@ -110,16 +110,16 @@ SHA-512.
 The intra-application communication is done via ContentProvider, unless
 further research into the subject would bring forth reasons against it.
 
-The application-server communication goes through the local database interface.
-Local database receives transactions from the application (Add or remove
-records). The local database interface should handle automatic synchronization
-with the external database, when the user has logged in. The local database
-interface must provide means of forwarding login / logout requests to the 
-server.
+The application-server communication goes through the local Trip storage
+interface. The storage interface receives transactions from the application
+(Add or remove records). The local storage interface should handle automatic
+synchronization with the external database, when the user has logged in. The
+local storage interface must provide means of forwarding login / logout
+requests to the server.
 
 ## Synchronization
 
-The local database must include methods and logic to correctly synchronize
-between the local database and the external database. The synchronization
-should be automatic when the user logs in.
+The local Trip storage interface must include methods and logic to correctly
+synchronize between the local database and the external database. The
+synchronization should be automatic when the user logs in.
 

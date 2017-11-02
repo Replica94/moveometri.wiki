@@ -9,26 +9,26 @@ Application is divided into 5 components:
 
 - Generate new Trip records based on data collected via GPS, timers,
 	user interaction and other methods
-- Send new Trip records to local trip database
+- Send new Trip records to the Trip storage interface
 
 ## Displaying and manipulating trip history 
 
 **Requirements**
 
-- Fetch Trips from local trip database
+- Fetch Trips from the Trip storage interface
 - Display previously recorded trips in a convenient user friendly format
 	- Possibly sort and filter
 - Provide means of deleting trips
-	- Communicate deletion requests to the local trip database
+	- Communicate deletion requests to the Trip storage interface
 
-## Local trip database
+## Trip storage interface
 
 **Requirements**
 
-- Store Trip records in the local storage
+- Store Trip records in the local database
 - Provide basic CRUD interface for the stored trips
 - Authenticate with the external database
-	- Synchronize Trips to external database
+	- Synchronize local database and external database
 
 ## External database connection
 

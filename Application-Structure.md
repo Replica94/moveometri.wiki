@@ -46,6 +46,8 @@ Application is divided into 5 components:
 - Provide an user interface for displaying and manipulating trip history
 - Provide an user interface for login and registration to the external
 	database
+- Provide an settings menu for user to adjust their settings
+    - User should be able to adjust preferred Trip categories 
 
 # Trip record
 

@@ -6,6 +6,7 @@ Here comes time used in project.
 * [Antti](#antti)
 * [Santeri](#santeri)
 * [Juha-Matti](#juha-matti)
+* [Total time spent](#total-time-spent)
 
 # Time used in project
 

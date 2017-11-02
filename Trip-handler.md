@@ -1,20 +1,30 @@
 # Trip handler
 ## Content
 
+[About](#about)
+[How it works](#how-it-works)
+[Technologies](#required-technologies)
+[Links](#links)
+
+## About
+
+Uses geolocation and shows the information.
+Calculates time from the start to finish and estimates the distance traveled from start to finish by collecting location data to a list.
+
 
 ## How it works
 
-When trip handler is run.
-* Takes up starting time.
-* Marks up the position in the map.
+When the trip handler is run.
+* Takes up the starting time.
+* Marks up the position on the map.
 
-When trip is running.
+When a trip is running.
 * Save user position.
 
 When trip ends.
-* Calculate the duration of trip.
-* Marks up the position in the map.
-* Calculate travel distance using saved geolocation positions when trip ends.
+* Calculate the duration of the trip.
+* Marks up the position on the map.
+* Calculate travel distance using saved geolocation positions when the trip ends.
 
 ## Required technologies
 
@@ -52,11 +62,11 @@ Add permission to use API
 Add following dependencies to build.graddle file.
 Using following google play services:
 * Location
-    * Get locatin of user when timer runs.
+    * Get the location of the user when the timer runs.
 * Maps
-    * Show map when timer runs.
-    * Adds marker for start and end position.
-    * Polyline is drawn when user travels during timer run.
+    * Show map when the timer runs.
+    * Adds a marker for the start and end position.
+    * Polyline is drawn when the user travels during timer run.
 
 ```android
 apply plugin: 'com.android.application'

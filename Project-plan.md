@@ -165,5 +165,5 @@ Risk severity is between 1 to 5.
 | Risk id | Risk name | Risk severity | Solution |
 |:---:|:---:|:---:|:---:|
 | 0 | Communication with person fails | 4 | Use other communication to get in contact with the person |
-| 1 | Project doesn't finish | 5 | Make sure people does something in the week |
+| 1 | Project doesn't finish | 5 | Make sure to communicate in the week about what is done |
 | n | Template | 0 | Solution |

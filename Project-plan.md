@@ -152,4 +152,16 @@ Our time plan:
 
 We are counting our time usage for the project in [Time Table page](time-table).
 
+## Communication plan
+
+We are using Slack as a communication plan.
+
 ## Risk plan
+
+Risk plan for our project. The severity tells how big the risk is the higher it is.
+
+| Risk id | Risk name | Risk severity | Solution |
+|:---:|:---:|:---:|:---:|
+| 0 | Communication with person fails | 8 | Use other communication to get in contact with the person |
+| 1 | Project doesn't finish | 10 | Make sure people does something in the week |
+| n | Template | 0 | Solution |

@@ -47,6 +47,26 @@ Application is divided into 5 components:
 - Provide an user interface for login and registration to the external
 	database
 
+# Trip record
+
+A single Trip record consists of the following fields:
+
+- category : String
+    - The user defined category for the trip
+- timeStamp : TimeStamp
+    - Begin time point of the trip
+- duration : Time
+    - Duration of the trip
+- distance : Number
+    - Distance of the trip in meters
+- id : Integer
+    - Unique identifier for the trip
+    - Used to uniquely identify the trip within the application
+
+The unique identifier for the Trip record is used for CRUD operations within the application.
+Local database <-> External database connection may use other methods of uniquely identifying 
+Trip records (such as checksums or the timeStamp).
+
 # Diagram
 
 [[images/appstruct.png]]

@@ -13,6 +13,7 @@
 * [Workload](#workload)
 * [Required objects](#required-objects)
 * [Time plan](#time-plan)
+* [Risk plan](#risk-plan)
 
 # Introduction
 
@@ -45,10 +46,10 @@ Main screen -> View history -> View all history -> Select category to view -> Re
 
 ## Creating user for app
 Main screen -> Select Login from menu -> Register user -> User registered and then return to main screen.
-Note, don't make it login automatically as user might not remember the username and password instantly.
+Note, don't make it login automatically as the user might not remember the username and password instantly.
 
-## Login to app to syncronize history with server
-Main screen -> Select Login from menu -> Login with user -> User logged in, return to main screen -> All history is automatically syncronized with server.
+## Login to app to synchronize history with server
+Main screen -> Select Login from a menu -> Login with user -> User logged in, return to the main screen -> All history is automatically synchronized with a server.
 
 # Mockups
 
@@ -134,3 +135,21 @@ Main screen -> Select Login from menu -> Login with user -> User logged in, retu
     * Distance - number.
 
 ## Time plan
+
+Our time plan:
+* Create Project plan.
+    * Need to be done week 44.
+* Add Android Studio project to GitHub.
+    * Maybe week 45.
+* Create database.
+    * Maybe week 45.
+* Tasked plans. Week 46-48.
+    * Antti plans and creates database functionality (login, logout, register).
+    * Santeri connects database history to the app (Fetch data from the database, synchronize).
+    * Juha-Matti creates required trip functionality (Distance traveled in time).
+* Combine functionalities. Week 48-49
+* Create a presentation to show the project in Week 50.
+
+We are counting our time usage for the project in [Time Table page](time-table).
+
+## Risk plan

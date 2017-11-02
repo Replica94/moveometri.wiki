@@ -3,7 +3,7 @@
 
 * [Introduction](#Introduction)
 * [Objectives](#Objectives)
-* [Use cases](#Use-cases)
+* [Use cases](#use-cases)
 * [Usage workflow](#Usage-workflow)
 * [Mockups](#Mockups)
 * [Object oriented programming](#OOP)

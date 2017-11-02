@@ -1,17 +1,17 @@
 # Cover page
 # Contents
 
-* [Introduction](#Introduction)
-* [Objectives](#Objectives)
+* [Introduction](#introduction)
+* [Objectives](#objectives)
 * [Use cases](#use-cases)
-* [Usage workflow](#Usage-workflow)
-* [Mockups](#Mockups)
-* [Object oriented programming](#OOP)
-* [UML](#UML)
-* [Database plan](#Database-planning)
-* [Backend](#Backend)
-* [Workload](#Workload)
-* [Required objects](#Required-objects)
+* [Usage workflow](#usage-workflow)
+* [Mockups](#mockups)
+* [Object oriented programming](#oop)
+* [UML](#uml)
+* [Database plan](#database-planning)
+* [Backend](#backend)
+* [Workload](#workload)
+* [Required objects](#required-objects)
 
 # Introduction
 

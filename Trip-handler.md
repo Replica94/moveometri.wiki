@@ -1,10 +1,10 @@
 # Trip handler
 ## Content
 
-[About](#about)
-[How it works](#how-it-works)
-[Technologies](#required-technologies)
-[Links](#links)
+* [About](#about)
+* [How it works](#how-it-works)
+* [Technologies](#required-technologies)
+* [Links](#links)
 
 ## About
 

@@ -2,10 +2,10 @@ Here comes time used in project.
 
 # Time tables
 
-* [Team meetings](##team-meetings)
-* [Antti](##antti)
-* [Santeri](##santeri)
-* [Juha-Matti](##juha-matti)
+* [Team meetings](#team-meetings)
+* [Antti](#antti)
+* [Santeri](#santeri)
+* [Juha-Matti](#juha-matti)
 
 # Time used in project
 

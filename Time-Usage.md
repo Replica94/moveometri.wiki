@@ -16,21 +16,21 @@ Here comes time used in project.
 
 ## Antti
 
-| What did you do | Time spent (h) |
+| Date | What did you do | Time spent (h) |
 |:---:|:---:|:---:|
 | 1.11.2017| Meeting | Quality time to figure out what to do. |
 || Total time spent | 0h |
 
 ## Santeri
 
-| What did you do | Time spent (h) |
+| Date | What did you do | Time spent (h) |
 |:---:|:---:|:---:|
 | 1.11.2017| Meeting | Quality time to figure out what to do. |
 || Total time spent | 0h |
 
 ## Juha-Matti
 
-| What did you do | Time spent (h) |
+| Date | What did you do | Time spent (h) |
 |:---:|:---:|:---:|
 | Nothing? | Quality time |
 || Total time spent | 0h |

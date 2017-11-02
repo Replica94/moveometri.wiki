@@ -13,6 +13,7 @@
 * [Workload](#workload)
 * [Required objects](#required-objects)
 * [Time plan](#time-plan)
+* [Communication plan](#communication-plan)
 * [Risk plan](#risk-plan)
 
 # Introduction

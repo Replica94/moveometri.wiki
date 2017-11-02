@@ -2,26 +2,37 @@ Here comes time used in project.
 
 # Time tables
 
-[Antti](#antti)
-[Santeri](#santeri)
-[Juha-Matti](#juha-matti)
+* [Antti](##antti)
+* [Santeri](##santeri)
+* [Juha-Matti](##juha-matti)
 
-# Who
-| What did you do | Time spent (h) |
-|:---:|:---:|
-| Nothing? | Quality time |
+#Time used in project
 
-# Antti
-| What did you do | Time spent (h) |
-|:---:|:---:|
-| Nothing? | Quality time |
+## Team meetings
 
-# Santeri
-| What did you do | Time spent (h) |
-|:---:|:---:|
-| Nothing? | Quality time |
+| Date | What did you do | Time spent (h) |
+|:---:|:---:|:---:|
+| 1.11.2017| Meeting | Quality time to figure out what to do. |
 
-# Juha-Matti
+## Antti
+
 | What did you do | Time spent (h) |
-|:---:|:---:|
+|:---:|:---:|:---:|
+| 1.11.2017| Meeting | Quality time to figure out what to do. |
+|| Total time spent | 0h |
+
+## Santeri
+
+| What did you do | Time spent (h) |
+|:---:|:---:|:---:|
+| 1.11.2017| Meeting | Quality time to figure out what to do. |
+|| Total time spent | 0h |
+
+## Juha-Matti
+
+| What did you do | Time spent (h) |
+|:---:|:---:|:---:|
 | Nothing? | Quality time |
+|| Total time spent | 0h |
+
+# Total time spent

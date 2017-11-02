@@ -30,9 +30,9 @@ synchronization will take place.
 # Database design
 
 Simple relational database suffices for both local and external database.
-The local database will be provided to the application via Android
-ContentProvider, unless further research into the subject gives reasons against
-it.
+The local database will be provided to the application via direct interfaces
+and an Android ContentProvider, unless further research into the subject gives
+reasons against it.
 
 ## Local database
 
@@ -87,6 +87,8 @@ MySQL database.
 	- Hashed password in Base64
 - passwordSalt : String
 	- Password salt in Base64
+- lastModification : TimeStamp
+	- Time stamp of last modification to the Trip records
 
 Password hashing algorithm is a subject to research. Possible candidate is
 SHA-512.
@@ -107,8 +109,8 @@ SHA-512.
 
 # Communication behaviour
 
-The intra-application communication is done via ContentProvider, unless
-further research into the subject would bring forth reasons against it.
+It is possible to implement communication with the ContentProvider. However
+the intra-application communication will likely occur via direct interfaces.
 
 The application-server communication goes through the local Trip storage
 interface. The storage interface receives transactions from the application
@@ -123,3 +125,11 @@ The local Trip storage interface must include methods and logic to correctly
 synchronize between the local database and the external database. The
 synchronization should be automatic when the user logs in.
 
+**Pulling the database**
+
+1. Application connects to the external database
+2. Application queries the external database for lastModification date
+3. Application compares the lastModification time stamp to lastSynchronization
+	- If lastSynchronization has occurred after lastModification, no sync
+	is necessary
+	- Otherwise query the database for new elements

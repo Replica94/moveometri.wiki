@@ -160,8 +160,10 @@ We are using Slack as a communication plan.
 
 Risk plan for our project. The severity tells how big the risk is the higher it is.
 
+Risk severity is between 1 to 5.
+
 | Risk id | Risk name | Risk severity | Solution |
 |:---:|:---:|:---:|:---:|
-| 0 | Communication with person fails | 8 | Use other communication to get in contact with the person |
-| 1 | Project doesn't finish | 10 | Make sure people does something in the week |
+| 0 | Communication with person fails | 4 | Use other communication to get in contact with the person |
+| 1 | Project doesn't finish | 5 | Make sure people does something in the week |
 | n | Template | 0 | Solution |

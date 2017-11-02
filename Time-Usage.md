@@ -32,7 +32,7 @@ Here comes time used in project.
 
 | Date | What did you do | Time spent (h) |
 |:---:|:---:|:---:|
-| Nothing? | Quality time |
+| 1.11.2017| Meeting | Quality time to figure out what to do. |
 || Total time spent | 0h |
 
 # Total time spent

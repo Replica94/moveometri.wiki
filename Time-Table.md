@@ -22,8 +22,8 @@ Here comes time used in project.
 |:---:|:---:|:---:|
 | 1.11.2017| Meeting | 3h |
 | 2.11.2017 | Application overall structure plan & diagram. Backend and database plans & UML. | 6 h |
-| 3.11.2017 | REST API planning. Project planning documentation. | 2 h |
-|| Total time | 11h |
+| 3.11.2017 | REST API and Server backend planning. Project planning documentation. | 3 h |
+|| Total time | 12h |
 
 ## Santeri
 

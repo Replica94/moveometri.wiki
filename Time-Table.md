@@ -11,17 +11,19 @@ Here comes time used in project.
 
 ## Team meetings
 
-| Date | What did you do | Time spent (h) |
+| Date | Description | Time spent (h) |
 |:---:|:---:|:---:|
-| 1.11.2017| Meeting | Quality time to figure out what to do. |
-|| Total time | 0h |
+| 1.11.2017| Project ideas, general planning, work assignments | 3h |
+|| Total time | 3h |
 
 ## Antti
 
-| Date | What did you do | Time spent (h) |
+| Date | Description | Time spent (h) |
 |:---:|:---:|:---:|
-| 1.11.2017| Meeting | Quality time to figure out what to do. |
-|| Total time | 0h |
+| 1.11.2017| Meeting | 3h |
+| 2.11.2017 | Application overall structure plan & diagram. Backend and database plans & UML. | 6 h |
+| 3.11.2017 | REST API planning. Project planning documentation. | 2 h |
+|| Total time | 11h |
 
 ## Santeri
 

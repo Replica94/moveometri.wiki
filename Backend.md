@@ -106,7 +106,6 @@ SHA-512.
 - accountId : Integer
 	- The account this trip belongs to
 
-
 # Communication behaviour
 
 It is possible to implement communication with the ContentProvider. However
@@ -133,3 +132,132 @@ synchronization should be automatic when the user logs in.
 	- If lastSynchronization has occurred after lastModification, no sync
 	is necessary
 	- Otherwise query the database for new elements
+
+# Server REST interface
+
+The current plan suggests using a REST API for the server backend, as it might
+be the simplest to use with the Android API. The communications will occur via
+HTTPS with HTTP Basic Authentication. 
+
+The server REST interface shall be as follows:
+
+### Common data specification
+
+All time stamps shall be Unix time stamps in milliseconds, i.e the milliseconds
+since the beginning of year 1970 in UTC.
+
+A trip record shall be an JSON object of the following form
+
+    category : string
+    timeStamp : number (timestamp, trip measure date)
+    uploadTimeStamp : number (timestamp, trip synchronization/upload date)
+    duration : number
+    distance : number
+    id : number
+    
+___
+    
+### account
+
+**GET**
+
+    https://servername/account
+
+Provides access to the user account information. Only gives access to the 
+information about currently authenticated account.
+
+*Return fields*
+
+- id : number
+- name : string
+- lastModification : number (timestamp)
+
+___
+
+**POST**
+    
+    https://servername/account
+
+Registers a new user account.
+
+*Post fields*
+
+- name : string
+- password : string
+
+___
+
+### account/password
+
+**POST**
+
+    https://servername/account/password
+
+Changes current user password. Becomes immediately effective.
+
+*Post fields*
+
+- password : string
+
+___
+
+### trips
+
+**POST**
+
+    https://servername/trips
+
+Adds a new trip. All related data is updated accordingly (namely account
+lastModification field)
+
+*Post fields*
+
+- trip : Trip
+
+*Return fields*
+
+- id : number (the unique id of newly added Trip)
+
+___
+
+**GET**
+
+    https://servername/trips
+    https://servername/trips?dateStart=:unixTimeStamp&dateEnd=:unixTimeStamp
+    https://servername/trips?uploadDateStart=:unixTimeStamp&uploadDateEnd=:unixTimeStamp
+    https://servername/trips/:id
+
+Gets trips associated with the account. Variation provide different querying
+methods such as querying by Trip measuring date or Trip upload date.
+
+*Return fields*
+
+- trips : Trip[]
+
+___
+
+**DELETE**
+
+    https://servername/trips
+    https://servername/trips?dateStart=:unixTimeStamp&dateEnd=:unixTimeStamp
+    https://servername/trips?uploadDateStart=:unixTimeStamp&uploadDateEnd=:unixTimeStamp
+    https://servername/trips/:id
+
+Deletes trips associated with the account. Variation provide different querying
+methods.
+
+___
+
+## HTTP status codes
+
+The following HTTP status codes shall be used:
+
+- HTTP 200 - OK
+- HTTP 400 - Bad request
+    - Failure, invalid input data
+- HTTP 401 - Unauthorized
+    - User authentication failed
+- HTTP 403 - Forbidden
+    - User not authorized to access data
+- HTTP 404 - Not found
+- HTTP 500 - Internal server error

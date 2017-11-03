@@ -56,9 +56,10 @@ Main screen -> Select Login from a menu -> Login with user -> User logged in, re
 [Ninja mock mockup](https://ninjamock.com/s/T6WGFWx)
 
 # OOP
+See [general application structure plan](Application-Structure).
 # UML
-# Database planning
-# Backend
+# Database planning & Backend
+See [backend planning](Backend).
 # Workload
 ## Required objects
 

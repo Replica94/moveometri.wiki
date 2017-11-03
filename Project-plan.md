@@ -58,6 +58,10 @@ Main screen -> Select Login from a menu -> Login with user -> User logged in, re
 # OOP
 See [general application structure plan](Application-Structure).
 # UML
+
+** Database/backend interface **
+[[images/TripDBUML.png]]
+
 # Database planning & Backend
 See [backend planning](Backend).
 # Workload

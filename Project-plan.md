@@ -19,6 +19,7 @@
 # Introduction
 
 What is the app
+Moveometri is an app that lets you measure the time and distance of a trip. These are then saved both locally and in an external database so the user can later pull up information about previous trips. This app can for example be used by people who have to travel a lot in their work using their own car and need to know their mileage for mileage allowance. This app can be used for example to easily look up your mileage over a specified amount of time.
 What does it do
 Where can it be used
 Who would use
@@ -29,6 +30,7 @@ Where it can be used
 What does it solve
 
 # Use cases
+
 # Usage workflow
 
 ## Using app

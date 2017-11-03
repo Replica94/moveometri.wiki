@@ -31,6 +31,8 @@ What does it solve
 
 # Use cases
 
+![Use Case](https://github.com/Replica94/moveometri/blob/master/UseCase.png)
+
 # Usage workflow
 
 ## Using app

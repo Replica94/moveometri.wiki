@@ -57,7 +57,7 @@ application but also includes a few special fields:
 - id : Integer
 - synchronized : Integer
 	- Account this trip is synchronized to. 0 if no account. Valid value must
-		equal to currentAccount
+equal to currentAccount or 0
 - extId : Integer
 	- Unique identifier used by the external relational database
 

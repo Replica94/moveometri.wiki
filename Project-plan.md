@@ -56,14 +56,21 @@ Main screen -> Select Login from a menu -> Login with user -> User logged in, re
 [Ninja mock mockup](https://ninjamock.com/s/T6WGFWx)
 
 # OOP
+
 See [general application structure plan](Application-Structure).
+
 # UML
 
-** Database/backend interface **
+The actual project work may deviate from the he UML diagrams below if more
+prudent or concise solutions arise, or if flaws in the designs are discovered.
+
+**Database/backend interface plan**
 [[images/TripDBUML.png]]
 
 # Database planning & Backend
+
 See [backend planning](Backend).
+
 # Workload
 ## Required objects
 

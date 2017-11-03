@@ -261,3 +261,8 @@ The following HTTP status codes shall be used:
     - User not authorized to access data
 - HTTP 404 - Not found
 - HTTP 500 - Internal server error
+
+# Server backend implementation
+
+Server backend implementation shall be written with Node.js. However
+this may change as server hosting options are considered.

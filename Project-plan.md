@@ -147,23 +147,31 @@ See [backend planning](Backend).
 - Setting up the project
 - Antti:
     - Local database & data providers
+- Juha-Matti:
+    - Investigating about required Trip Activity functionality and collect them in Trip handler [page](trip-handler)
 
 ## Week 46
 
 - Antti:
     - Local database & data providers
+- Juha-Matti:
+    - Creating basic view for Trip activity and StopTimer class
 
 ## Week 47
 
 - Antti:
     - Local database & data providers
     - Authentication interface
+- Juha-Matti:
+    - Adding map view and creating TravelTimer and TripTimer class
 
 ## Week 48
 
 - Final documentation
 - Antti:
     - Server backend implementation
+- Juha-Matti:
+    - Finishing Trip activity and making sure it has planned functionality
 
 ## Week 49
 
@@ -172,6 +180,8 @@ See [backend planning](Backend).
 - Antti:
     - Server backend implementation
     - Application <-> Server communication & synchronization
+- Juha-Matti:
+    - Application testing.
 
 ## Week 50
 

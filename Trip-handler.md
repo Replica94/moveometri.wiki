@@ -11,6 +11,9 @@
 Uses geolocation and shows the information.
 Calculates time from the start to finish and estimates the distance traveled from start to finish by collecting location data to a list.
 
+## UML
+
+![Trip activity UML](https://drive.google.com/open?id=0B1h2ETEzTOAXSlpxVlhHOWliRms)
 
 ## How it works
 

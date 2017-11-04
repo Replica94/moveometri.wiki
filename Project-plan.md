@@ -148,7 +148,7 @@ See [backend planning](Backend).
 - Antti:
     - Local database & data providers
 - Juha-Matti:
-    - Investigating about required Trip Activity functionality and collect them in Trip handler [page](trip-handler)
+    - Investigating about required Trip Activity functionality to Trip activity [page](trip-activity)
 
 ## Week 46
 

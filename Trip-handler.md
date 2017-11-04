@@ -13,7 +13,7 @@ Calculates time from the start to finish and estimates the distance traveled fro
 
 ## UML
 
-![Trip activity UML](https://drive.google.com/open?id=0B1h2ETEzTOAXSlpxVlhHOWliRms)
+![Trip activity UML](https://github.com/Replica94/moveometri/blob/master/TripUML.jpg?raw=true)
 
 ## How it works
 

@@ -1,4 +1,4 @@
-# Trip handler
+# Trip activity
 ## Content
 
 * [About](#about)
@@ -17,7 +17,7 @@ Calculates time from the start to finish and estimates the distance traveled fro
 
 ## How it works
 
-When the trip handler is run.
+When the trip activity is run.
 * Takes up the starting time.
 * Marks up the position on the map.
 

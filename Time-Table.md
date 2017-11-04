@@ -29,14 +29,16 @@ Here comes time used in project.
 
 | Date | What did you do | Time spent (h) |
 |:---:|:---:|:---:|
-| 1.11.2017| Meeting | Quality time to figure out what to do. |
-|| Total time | 0h |
+| 1.11.2017| Meeting, quality time to figure out what to do. | 3h |
+|| Total time | 3h |
 
 ## Juha-Matti
 
 | Date | What did you do | Time spent (h) |
 |:---:|:---:|:---:|
-| 1.11.2017| Meeting | Quality time to figure out what to do. |
-|| Total time | 0h |
+| 1.11.2017 | Meeting and some Github documentation | 8h |
+| 2.11.2017 | Github wiki documentation and Trip activity investigation | 8h |
+| 4.11.2017| Updating wiki documentation | 2h |
+|| Total time | 18h |
 
 

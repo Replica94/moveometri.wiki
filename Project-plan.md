@@ -1,4 +1,3 @@
-# Cover page
 # Contents
 
 * [Introduction](#introduction)
@@ -203,15 +202,3 @@ We are counting our time usage for the project in [Time Table page](time-table).
 ## Communication plan
 
 We are using Slack as a communication platform. We can also connect using whatsapp, steam, discord and email.
-
-## Risk plan
-
-Risk plan for our project. The severity tells how big the risk is the higher it is.
-
-Risk severity is between 1 to 5.
-
-| Risk id | Risk name | Risk severity | Solution |
-|:---:|:---:|:---:|:---:|
-| 0 | Communication with person fails | 4 | Use other communication to get in contact with the person |
-| 1 | Project doesn't finish | 5 | Make sure to communicate in the week about what is done |
-| n | Template | 0 | Solution |

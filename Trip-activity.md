@@ -8,8 +8,8 @@
 
 ## About
 
-Uses geolocation and shows the information.
-Calculates time from the start to finish and estimates the distance traveled from start to finish by collecting location data to a list.
+Trip activity is an activity to time the trip in MoveoMetri app.
+It uses time and current location to calculate the information about how long trip was timed, how far was traveled and show the travel route on the map.
 
 ## UML
 

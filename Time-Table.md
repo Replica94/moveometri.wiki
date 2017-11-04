@@ -30,7 +30,8 @@ Here comes time used in project.
 | Date | What did you do | Time spent (h) |
 |:---:|:---:|:---:|
 | 1.11.2017| Meeting, quality time to figure out what to do. | 3h |
-|| Total time | 3h |
+| 1.11.2017| Project planning documentation | 1h |
+|| Total time | 4h |
 
 ## Juha-Matti
 

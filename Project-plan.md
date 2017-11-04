@@ -67,6 +67,9 @@ prudent or concise solutions arise, or if flaws in the designs are discovered.
 **Database/backend interface plan**
 [[images/TripDBUML.png]]
 
+**Trip Activity UML plan**
+![Trip activity UML](https://github.com/Replica94/moveometri/blob/master/TripUML.jpg?raw=true)
+
 # Database planning & Backend
 
 See [backend planning](Backend).

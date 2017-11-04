@@ -135,35 +135,48 @@ See [backend planning](Backend).
     * Stop trip.
         * Save the information.
 
-### Database
+# Time plan
 
-* User.
-    * UserId - primary key.
-    * Username - string.
-    * Password - string.
-    * Trips - key.
-* Trip.
-    * TripId - primary key.
-    * Category - string.
-    * Date - date.
-    * Time - time.
-    * Distance - number.
+## Week 44
 
-## Time plan
+- Project planning.
+- General division of responsibilities for team members.
 
-Our time plan:
-* Create Project plan.
-    * Need to be done week 44.
-* Add Android Studio project to GitHub.
-    * Maybe week 45.
-* Create database.
-    * Maybe week 45.
-* Tasked plans. Week 46-48.
-    * Antti plans and creates database functionality (login, logout, register).
-    * Santeri connects database history to the app (Fetch data from the database, synchronize).
-    * Juha-Matti creates required trip functionality (Distance traveled in time).
-* Combine functionalities. Week 48-49
-* Create a presentation to show the project in Week 50.
+## Week 45
+
+- Setting up the project
+- Antti:
+    - Local database & data providers
+
+## Week 46
+
+- Antti:
+    - Local database & data providers
+
+## Week 47
+
+- Antti:
+    - Local database & data providers
+    - Authentication interface
+
+## Week 48
+
+- Final documentation
+- Antti:
+    - Server backend implementation
+
+## Week 49
+
+- Project seminar preparations
+- Final documentation
+- Antti:
+    - Server backend implementation
+    - Application <-> Server communication & synchronization
+
+## Week 50
+
+- Project seminar preparations
+- Final documentation
 
 We are counting our time usage for the project in [Time Table page](time-table).
 

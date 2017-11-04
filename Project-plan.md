@@ -149,6 +149,8 @@ See [backend planning](Backend).
     - Local database & data providers
 - Juha-Matti:
     - Investigating about required Trip Activity functionality to Trip activity [page](trip-activity)
+- Santeri:
+    - Main screen & settings page
 
 ## Week 46
 
@@ -156,6 +158,8 @@ See [backend planning](Backend).
     - Local database & data providers
 - Juha-Matti:
     - Creating basic view for Trip activity and StopTimer class
+- Santeri:
+    - Main Screen & settings page. Start History page
 
 ## Week 47
 
@@ -164,6 +168,8 @@ See [backend planning](Backend).
     - Authentication interface
 - Juha-Matti:
     - Adding map view and creating TravelTimer and TripTimer class
+- Santeri:
+    - History graph and list. Provide dummy data initially to test functionality.
 
 ## Week 48
 
@@ -172,6 +178,8 @@ See [backend planning](Backend).
     - Server backend implementation
 - Juha-Matti:
     - Finishing Trip activity and making sure it has planned functionality
+- Santeri:
+    - History synchronization (if possible)
 
 ## Week 49
 
@@ -182,6 +190,8 @@ See [backend planning](Backend).
     - Application <-> Server communication & synchronization
 - Juha-Matti:
     - Application testing.
+- Santeri:
+    - History synchronization
 
 ## Week 50
 

@@ -40,7 +40,8 @@ Here comes time used in project.
 |:---:|:---:|:---:|
 | 1.11.2017 | Meeting and some Github documentation | 8h |
 | 2.11.2017 | Github wiki documentation and Trip activity investigation | 8h |
-| 4.11.2017| Updating wiki documentation | 2h |
-|| Total time | 18h |
+| 4.11.2017 | Updating wiki documentation | 2h |
+| 15.11.2017 | Created new branch for TripActivity and made some android code | 4h |
+|| Total time | 22h |
 
 

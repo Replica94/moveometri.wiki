@@ -43,9 +43,13 @@ Add following lines in AndroidManifest.xml
 ```android
 <application>
     ...
+
+    <!--Using this service version-->
     <meta-data
-    android:name="com.google.android.gms.version"
-    android:value="@integer/google_play_services_version" />
+        android:name="com.google.android.service.version"
+        android:value="46"/>
+
+    <!--Google maps API key, the studios SHA1 key is required to be attached in [here](https://console.developers.google.com/apis/) to view and get new maps-->
     <meta-data
         android:name="com.google.android.geo.API_KEY"
         android:value="YOUR_API_KEY"/>
@@ -94,12 +98,23 @@ apply plugin: 'com.android.application'
 
 ## Result
 
-Making trip activity there was some difficulties and changes to the plans when making the functionality.
+### Timers
+
+StopTimer difficulties:
+- To get proper time we used System.getCurrentTimeMills() and saved it in new Date. Tried different kinds of calss calenderies, but they didn't give the right time.
+- Tried to save times in a HashMap as it had a key and value. Little did I know that it overwrites Objects with the same key and so moved to own TripEntry class and normal list to do this functionality.
+- Listed times and locations in one same list using TripEntry. TripEntry contains two values (String and Object, which can be anything).
+- To save the information we used String tags, "D" for dates, "P" for pauses and "L" for locations, and Object which takes any value in it and used a cast to use it again in the right type.
+
+Making TravelTimer there was some difficulties and changes to the plans when making the functionality.
 - Instead of using Google Services Location API, we used android built in location updates and implemented new LocationListener to tell when there is changes to the current location.
 - UML design was almost accurate. Instead of making TravelTimer and then combining it to the TripTimer we just inherited the StopTimer class and added the functionality there.
-- Listed times and locations in one same list using TripEntry. TripEntry contains two values (String and Object, which can be anything).
-- To save the infomation we used String tags, D for dates, P for pauses and L for locations, and Object which takes any value in it and use cast to use it again in the right type.
-- We shared the collected trip information through different activities using intents.
+
+### Activity
+
+Creating activity was a simple process, but there was still some trouble, but it was a lot simpler
+
+Shared the collected trip information through different activities using intents.
 
 ## Links
 

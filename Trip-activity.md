@@ -14,6 +14,7 @@ It uses time and current location to calculate the information about how long tr
 
 ## UML
 
+Changes: Timer -> StopTimer -> TravelTimer. TripTimer class wasn't required.
 ![Trip activity UML](https://github.com/Replica94/moveometri/blob/master/TripUML.jpg?raw=true)
 
 ## How it works

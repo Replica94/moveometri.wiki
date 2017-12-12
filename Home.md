@@ -7,4 +7,5 @@ The project started 1.11.2017.
 Project team members: Juha-Matti Kokkonen, Antti Mäkelä & Santeri Taponen
 
 **[Project plan](project-plan)**
+
 **[Final documentation](final-documentation)**

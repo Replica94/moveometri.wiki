@@ -2,11 +2,9 @@
 
 * [Overview](#overview)
 * [UI](#ui)
+* [Trip](#trip)
+* [Database](#database)
 * [Self assessment](#self-assessment)
-* [](#)
-* [](#)
-* [](#)
-* [](#)
 
 ## Overview
 
@@ -14,6 +12,12 @@ Moveometri is an app that lets the user measure the time and distance of trip. T
 
 ## UI
 
-UI has changed from the original [mockup](https://ninjamock.com/s/T6WGFWx). 
+UI has changed from the original [mockup](https://ninjamock.com/s/T6WGFWx). The main screen now has the history and trip creation interface in it.
+
+## Trip
+
+
+## Database
+
 
 ## Self assessment

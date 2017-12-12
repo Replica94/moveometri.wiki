@@ -12,7 +12,7 @@ Moveometri is an app that lets the user measure the time and distance of trip. T
 
 ## UI
 
-UI has changed from the original [mockup](https://ninjamock.com/s/T6WGFWx). The main screen now has the history and trip creation interface in it.
+UI has changed from the original [mockup](https://ninjamock.com/s/T6WGFWx). The main screen now has the history and trip creation interface in it. Categories are now typed instead of choosing them from a menu.
 
 ## Trip
 

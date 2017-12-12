@@ -23,7 +23,7 @@ List is to save the timer changes using string and object pointers.
 
 Timer has has methods Start, Pause and Stop and the only take up times when they are used. When Stop method is used, it will calculate the time and show the result. Time is taken from current device current time.
 
-Locations are updated every 10 seconds and user has traveled more than 5 meters. Unlike at first about using Google Services Location API, we ended using Android built in LocationManager and LocationListener as it doesn't seem to have any payment requirements to get the location after some time.
+Locations are updated every 10 seconds and user has traveled more than 5 meters. Unlike at first about using Google Services Location API, we ended using Android built in LocationManager and LocationListener as it doesn't seem to have any payment requirements to get the location after some time. The location is updated using GPS.
 
 When timer runs, you can use map to see your current location and path you are traveling.
 

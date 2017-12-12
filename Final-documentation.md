@@ -66,3 +66,11 @@ Trip screen:
 ![](https://github.com/Replica94/moveometri/blob/master/Pictures/pic4.png)
 
 ## Self assessment
+
+### Juha-Matti Kokkonen - H8672
+
+Did okay, Timer, location and map works great. They were made later than presumed though.
+Learned to use times, locations and permissions in Android application.
+If I were to continue, I might add paths to local storage to view them later in the map, or save a screenshot of the screen to watch it later.
+And maybe share the travel routes and current position with friends through the server.
+3 would be sufficient grade.

@@ -47,8 +47,13 @@ The database itself was not MySQL, but SQLite. The rationale behind this decisio
 Main screen:
 
 ![](https://github.com/Replica94/moveometri/blob/master/Pictures/pic1.png)
+
 Login page:
 
 ![](https://github.com/Replica94/moveometri/blob/master/Pictures/pic2.png)
+
+Trip screen:
+
+![](https://github.com/Replica94/moveometri/blob/master/Pictures/pic4.png)
 
 ## Self assessment

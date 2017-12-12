@@ -42,6 +42,17 @@ Here comes time used in project.
 | 2.11.2017 | Github wiki documentation and Trip activity investigation | 8h |
 | 4.11.2017 | Updating wiki documentation | 2h |
 | 15.11.2017 | Created new branch for TripActivity and made some android code | 4h |
-|| Total time | 22h |
+| 20.11 | Tried to make the timer, calendar didn't provide times. | 6h |
+| 21.11 | System time worked, Duration gives random times | 4h |
+| 27.11 | Moved times to ArrayList and seems to work | 4h |
+| 2.12  | Github refused to push the data, so I made them again, now with a lot more speed. | 4h |
+| 3.12  | Handling locations works with the stoptimer | 8h |
+| 5.12  | Location updates work | 8h |
+| 6.12  | Added TravelTimer to TripActivity | 4h |
+| 8.12  | Merged TripActivity with db branch | 4h |
+| 9.12  | Intent handling the changing the activity to TripActivity | 6h |
+| 11.12 | Added category to the trip | 2h |
+| 12.12 | Fixed a bug when using android back button to leave TripActivity would crash app and updated documents with others | 4h |
+|| Total time | 74h |
 
 

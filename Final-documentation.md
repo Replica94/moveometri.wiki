@@ -4,6 +4,7 @@
 * [UI](#ui)
 * [Trip](#trip)
 * [Database](#database)
+* [Screenshots](#screenshots)
 * [Self assessment](#self-assessment)
 
 ## Overview
@@ -19,5 +20,6 @@ UI has changed from the original [mockup](https://ninjamock.com/s/T6WGFWx). The 
 
 ## Database
 
+## Screenshots
 
 ## Self assessment

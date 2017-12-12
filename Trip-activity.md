@@ -4,6 +4,7 @@
 * [About](#about)
 * [How it works](#how-it-works)
 * [Technologies](#required-technologies)
+* [Resilt](#result)
 * [Links](#links)
 
 ## About
@@ -20,18 +21,19 @@ It uses time and current location to calculate the information about how long tr
 When the trip activity is run.
 * Takes up the starting time.
 * Marks up the position on the map.
+* Draws line of the route user is traveling.
 
 When a trip is running.
-* Save user position.
+* Save and update user position.
 
 When trip ends.
 * Calculate the duration of the trip.
-* Marks up the position on the map.
-* Calculate travel distance using saved geolocation positions when the trip ends.
+* Marks up the current position on the map.
+* Calculate traveled distance using saved path positions when the trip ends.
 
 ## Required technologies
 
-Google Play Services [Setup guide](https://developers.google.com/android/guides/setup).
+- Google Play Services [Setup guide](https://developers.google.com/android/guides/setup).
 
 ### Dependencies
 
@@ -55,17 +57,25 @@ Add following lines in AndroidManifest.xml
 Add permission to use API
 ```android
 <manifest>
-<uses-permission
-    android:name="android.permission.WRITE_EXTERNAL_STORAGE"
-    android:maxSdkVersion="18" />
+
+    <!--Location permissions-->
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+
+    <!--Internet access and Map permissions-->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <!--Map show in this OpenGL version-->
+    <uses-feature
+        android:glEsVersion="0x00020000"
+        android:required="true"/>
     
 </manifest>
 ```
 
 Add following dependencies to build.graddle file.
 Using following google play services:
-* Location
-    * Get the location of the user when the timer runs.
 * Maps
     * Show map when the timer runs.
     * Adds a marker for the start and end position.
@@ -77,13 +87,21 @@ apply plugin: 'com.android.application'
 
     dependencies {
         compile 'com.google.android.gms:play-services:11.4.2'
-        compile 'com.google.android.gms:play-services-location:11.4.2'
         compile 'com.google.android.gms:play-services-maps:11.4.2'
     }
 
 ```
 
-### Links
+## Result
+
+Making trip activity there was some difficulties and changes to the plans when making the functionality.
+- Instead of using Google Services Location API, we used android built in location updates and implemented new LocationListener to tell when there is changes to the current location.
+- UML design was almost accurate. Instead of making TravelTimer and then combining it to the TripTimer we just inherited the StopTimer class and added the functionality there.
+- Listed times and locations in one same list using TripEntry. TripEntry contains two values (String and Object, which can be anything).
+- To save the infomation we used String tags, D for dates, P for pauses and L for locations, and Object which takes any value in it and use cast to use it again in the right type.
+- We shared the collected trip information through different activities using intents.
+
+## Links
 
 * [Setting up Google Play Service](https://developers.google.com/android/guides/setup)
 * [Google Developer Console](https://console.developers.google.com/)

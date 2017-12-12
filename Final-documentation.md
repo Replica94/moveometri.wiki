@@ -9,7 +9,7 @@
 
 ## Overview
 
-Moveometri is an app that lets the user measure the time and distance of trip. The trips are first saved locally and can be synced to a cloud. Syncing can be done after logging in. 
+Moveometri is an app that lets the user measure the time and distance of trip. The trips are first saved locally and can be synced to a cloud. Syncing can be done after logging in. The UI has changed from from the original. 
 
 ## UI
 

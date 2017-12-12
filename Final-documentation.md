@@ -2,7 +2,7 @@
 
 * [Overview](#overview)
 * [UI](#ui)
-* [](#)
+* [Self assessment](#self-assessment)
 
 ## Overview
 
@@ -10,3 +10,4 @@ Moveometri is an app that lets the user measure the time and distance of trip. T
 
 ## UI
 
+## Self assessment

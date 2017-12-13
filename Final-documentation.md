@@ -74,3 +74,7 @@ Learned to use times, locations and permissions in Android application.
 If I were to continue, I might add paths to local storage to view them later in the map, or save a screenshot of the screen to watch it later.
 And maybe share the travel routes and current position with friends through the server.
 3 would be sufficient grade.
+
+### Santeri Taponen
+
+Overall an okay project. Most things were made behind the original schedule and I did not use as much time making this project as I maybe should have.

@@ -78,3 +78,7 @@ And maybe share the travel routes and current position with friends through the 
 ### Santeri Taponen
 
 Overall an okay project. Most things were made behind the original schedule and I did not use as much time making this project as I maybe should have.
+
+### Antti Mäkelä
+
+Most of the time I spent went to figuring out a way to get JSON HTTP communication working to the REST api and the server itself. As no libraries were used to facilitate client side REST communication I learned much of the Android HTTP Requests API. Designing the implementation of the backend before implementing it was worthwile. Learning how to use D programming language and vibe.d library were more tangential, but using a new framework is always worth the experience.

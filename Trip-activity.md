@@ -126,3 +126,4 @@ Shared the collected trip information through different activities using intents
 * [Google Maps Location](https://developers.google.com/maps/documentation/android-api/location)
 * [Google Maps custom Markers](https://developers.google.com/maps/documentation/android-api/marker)
 * [Google Maps Shapes - Polyline](https://developers.google.com/maps/documentation/android-api/shapes)
+* [Android LocationManager vs Google Play Services](https://stackoverflow.com/questions/33022662/android-locationmanager-vs-google-play-services)

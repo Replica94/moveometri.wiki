@@ -24,7 +24,17 @@ Here comes time used in project.
 | 2.11.2017 | Application overall structure plan & diagram. Backend and database plans & UML. | 6h |
 | 3.11.2017 | REST API and Server backend planning. Project planning documentation. | 3h |
 | 4.11.2017 | Project planning documentation | 2h |
-|| Total time | 14h |
+| 20.11.2017 | Additional server backend planning | 5h |
+| 22.11.2017 | Initial database implementation | 2h |
+| 2.12.2017 | Server backend & authentication implementation | 7h |
+| 3.12.2017 | Server REST implementation | 4h |
+| 3.12.2017 | Android JSON REST HTTP connection implementation | 3h |
+| 4.12.2017 | User authentication | 3h |
+| 5.12.2017 | Local-remote synchronization | 3h |
+| 9.12.2017 | Additional local interface implementation | 3h |
+| 11.12.2017 | User-interface programming and bug fixing | 1h |
+| 12.12.2017 | Final documentation and presentation | 4h |
+|| Total time | 49h |
 
 ## Santeri
 
